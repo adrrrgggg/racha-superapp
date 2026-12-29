@@ -1,0 +1,13 @@
+import toca from "./toca.js";
+import verde from "./verde.js";
+import esquiva from "./esquiva.js";
+import desliza from "./desliza.js";
+import frena from "./frena.js";
+import centro from "./centro.js";
+import mantener from "./mantener.js";
+import arrastra from "./arrastra.js";
+import mayor from "./mayor.js";
+import suma from "./suma.js";
+import ordena from "./ordena.js";
+import memoria from "./memoria.js";
+export default {toca,verde,esquiva,desliza,frena,centro,mantener,arrastra,mayor,suma,ordena,memoria};

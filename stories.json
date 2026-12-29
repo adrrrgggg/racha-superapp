@@ -1,0 +1,14 @@
+[{"id":"faro","title":"El faro apagado","need":0,"start":"a","nodes":{
+"a":{"t":"La luz del faro se apagó y un barco se acerca a las rocas.","o":[["Subir por la escalera","b"],["Revisar el sótano","c"]]},
+"b":{"t":"Arriba la lámpara está intacta, pero no llega corriente.","o":[["Bajar al generador","d"]]},
+"c":{"t":"En el sótano huele a combustible. Un gato te mira junto al bidón.","o":[["Llenar el generador","d"]]},
+"d":{"t":"El generador tose. El barco hace sonar la sirena.","o":[["Tirar de la palanca","e"],["Encender una bengala","f"]]},
+"e":{"t":"El faro despierta y el barco vira a tiempo.","o":[]},
+"f":{"t":"La bengala ilumina las rocas. El capitán te saluda al pasar.","o":[]}}},
+{"id":"tren","title":"El último vagón","need":6,"start":"a","nodes":{
+"a":{"t":"Despiertas solo en un tren que no se detiene.","o":[["Ir a la locomotora","b"],["Mirar tu boleto","c"]]},
+"b":{"t":"La puerta está cerrada y pide una clave.","o":[["Buscar pistas","d"]]},
+"c":{"t":"El boleto dice: la clave es tu número de asiento.","o":[["Volver a tu asiento","d"]]},
+"d":{"t":"Asiento 27. El túnel se acerca.","o":[["Marcar 27","e"],["Tirar del freno","f"]]},
+"e":{"t":"La puerta se abre: el maquinista solo se había dormido.","o":[]},
+"f":{"t":"El tren frena en una estación que no está en ningún mapa.","o":[]}}}]

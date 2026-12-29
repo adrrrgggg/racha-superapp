@@ -1,0 +1,15 @@
+{"modes":{"racha": {"enabled": true, "killSwitchUrl": null}, "daily": {"enabled": true, "killSwitchUrl": null}, "stories": {"enabled": true, "killSwitchUrl": null}, "challenge": {"enabled": true, "killSwitchUrl": null}, "utils": {"enabled": true, "killSwitchUrl": null}},
+"games":[
+{"id": "toca", "verb": "Toca", "help": "Toca el círculo", "pack": "reflejos", "time": 7, "weight": 1, "enabled": true, "killSwitchUrl": null},
+{"id": "verde", "verb": "Espera", "help": "Toca solo en verde", "pack": "reflejos", "time": 6, "weight": 1, "enabled": true, "killSwitchUrl": null},
+{"id": "esquiva", "verb": "Esquiva", "help": "Arrastra y sobrevive", "pack": "reflejos", "time": 6, "weight": 1, "enabled": true, "killSwitchUrl": null},
+{"id": "desliza", "verb": "Desliza", "help": "Sigue la flecha", "pack": "reflejos", "time": 7, "weight": 1, "enabled": true, "killSwitchUrl": null},
+{"id": "frena", "verb": "Frena", "help": "Detén la barra en el amarillo", "pack": "precision", "time": 6, "weight": 1, "enabled": true, "killSwitchUrl": null},
+{"id": "centro", "verb": "Calza", "help": "Toca cuando coincidan", "pack": "precision", "time": 7, "weight": 1, "enabled": true, "killSwitchUrl": null},
+{"id": "mantener", "verb": "Mantén", "help": "Suelta en la zona amarilla", "pack": "precision", "time": 6, "weight": 1, "enabled": true, "killSwitchUrl": null},
+{"id": "arrastra", "verb": "Lleva", "help": "Arrastra la bola a la meta", "pack": "precision", "time": 7, "weight": 1, "enabled": true, "killSwitchUrl": null},
+{"id": "mayor", "verb": "Elige", "help": "Lee la consigna", "pack": "mente", "time": 5, "weight": 1, "enabled": true, "killSwitchUrl": null},
+{"id": "suma", "verb": "Suma", "help": "Toca el resultado", "pack": "mente", "time": 9, "weight": 1, "enabled": true, "killSwitchUrl": null},
+{"id": "ordena", "verb": "Ordena", "help": "De menor a mayor", "pack": "mente", "time": 9, "weight": 1, "enabled": true, "killSwitchUrl": null},
+{"id": "memoria", "verb": "Repite", "help": "Repite colores y figuras", "pack": "mente", "time": 7, "weight": 1, "enabled": true, "killSwitchUrl": null}
+]}
