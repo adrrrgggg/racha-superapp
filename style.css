@@ -1,0 +1,35 @@
+:root{color-scheme:light;--bg:#e9efff;--ink:#17153b;--card:#fff;--a:#4b36e8;--hi:#ffcf24;--ok:#0b9e6a;--no:#e23d5b}
+@media(prefers-color-scheme:dark){:root{color-scheme:dark;--bg:#17153b;--ink:#f2f1ff;--card:#27245c;--a:#8d7dff}}
+*{box-sizing:border-box}html,body{height:100%;margin:0;background:var(--bg);color:var(--ink);font:16px system-ui,sans-serif;user-select:none}
+/* Safe-areas: Capacitor inyecta --safe-area-inset-*; en navegador se usa env(). */
+:root{--st:var(--safe-area-inset-top,env(safe-area-inset-top,0px));--sb:var(--safe-area-inset-bottom,env(safe-area-inset-bottom,0px));--sl:var(--safe-area-inset-left,env(safe-area-inset-left,0px));--sr:var(--safe-area-inset-right,env(safe-area-inset-right,0px))}
+html,body{overflow:hidden;overscroll-behavior:none}
+/* --vh y --vt los fija main.js con visualViewport para que el teclado no tape los campos. */
+main{position:fixed;left:0;right:0;top:var(--vt,0px);width:100%;max-width:420px;height:var(--vh,100dvh);margin:auto;display:flex;flex-direction:column;gap:8px;padding:calc(var(--st) + 8px) max(12px,var(--sr)) calc(var(--sb) + 8px) max(12px,var(--sl))}
+header{min-height:36px;display:flex;align-items:center;justify-content:space-between;gap:8px}
+#title{font-size:1.05rem;letter-spacing:-.01em}
+body[data-view=run] #title{visibility:hidden}
+#stage{flex:1;min-height:0;position:relative}
+canvas{width:100%;height:100%;object-fit:contain;touch-action:none}
+#ui{position:absolute;inset:0;display:flex;flex-direction:column;justify-content:safe center;gap:10px;padding:20px;text-align:center;background:var(--card);border-radius:20px;overflow:auto;animation:in .22s ease-out}
+#ui[hidden]{display:none}@keyframes in{from{opacity:0;transform:scale(.94)}}@media(prefers-reduced-motion){#ui{animation:none}}
+h1{font-size:4rem;margin:0;letter-spacing:-.04em}p{margin:0}img{max-width:100%;max-height:55vh;align-self:center}
+button{font:700 1rem system-ui;border:2px solid var(--a);background:none;color:var(--ink);border-radius:14px;padding:12px}
+button.p{background:var(--hi);border-color:var(--hi);color:#17153b}header button{padding:6px 12px}
+textarea,input:not([type]){font:inherit;width:100%;padding:8px;border-radius:10px;border:2px solid var(--a);background:var(--card);color:var(--ink)}
+#ui>*{flex-shrink:0}
+td,th{padding:3px;font-size:.85rem}
+h2{margin:0;font-size:1.5rem;letter-spacing:-.02em}
+table{width:100%;border-collapse:collapse;table-layout:fixed}th{font-size:.66rem;overflow-wrap:anywhere;vertical-align:bottom}th:first-child{width:25%}label{text-align:left}
+textarea,input:not([type]){user-select:text;-webkit-user-select:text;font-size:16px;scroll-margin:24px}
+/* Barra inferior: 6 secciones, pensada para 320 px de ancho. */
+#nav{display:flex;gap:2px;background:var(--card);border-radius:18px;padding:4px}
+#nav button{flex:1 1 0;min-width:0;min-height:52px;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:2px;border:0;border-radius:14px;padding:4px 0;font:600 .68rem system-ui;color:var(--ink);opacity:.7}
+#nav button[aria-current]{background:var(--a);color:#fff;opacity:1}
+#nav svg{width:22px;height:22px;fill:none;stroke:currentColor;stroke-width:1.8;stroke-linecap:round;stroke-linejoin:round}
+#nav span{max-width:100%;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+body[data-view=run] #nav,body.typing #nav{display:none}
+body.typing main{padding-bottom:8px}
+/* Mientras hay un anuncio simulado encima (#ui extra de core/ads.js), la barra no responde. */
+#stage:has(#ui~#ui)~#nav{pointer-events:none;opacity:.4}
+@media(max-width:340px){main{padding-left:max(8px,var(--sl));padding-right:max(8px,var(--sr))}#ui{padding:14px}#nav button{font-size:.6rem}th{font-size:.54rem;padding:3px 1px}td{font-size:.8rem}}
